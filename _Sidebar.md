@@ -1,6 +1,6 @@
 # 🖥️ FrontEnd
 
-- 🎨 Colors
+- [🎨 Colors](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd-Colors)
 - ✏️ Design
 - 🧩 Components
 
