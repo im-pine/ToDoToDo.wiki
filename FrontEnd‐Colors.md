@@ -14,11 +14,15 @@ Mantine UI의 컬러는 사용하지 않으며, Mantine의 컬러 설정 역시 
 
 ***
 
+<details>
+<summary>💻 Code</summary>
+
+- [Mantine 색상 설정](https://github.com/im-pine/ToDoToDo/blob/main/src/styles/mantine.ts)
+</details>
 
 <details>
 <summary>📎 Reference</summary>
 
 - [Tailwind CSS Colors](https://tailwindcss.com/docs/colors)
 - [ToDoToDo Project Colors](https://www.figma.com/design/WqAzHZ89oEReYfgQatwY1U/TODOTODO?node-id=3-23&t=FFOTjBqxK76MHKzh-4)
-- [Mantine 색상 설정 코드](https://github.com/im-pine/ToDoToDo/blob/main/src/styles/mantine.ts)
 </details>
