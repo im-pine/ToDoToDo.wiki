@@ -3,6 +3,7 @@
 - 🎨 [Colors](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Colors)
 - ✏️ Design
 - 🧩 [Components](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components)
+  - [ToDo](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components#-todo)
 
 # ⚙️ BackEnd
 
