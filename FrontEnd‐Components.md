@@ -58,4 +58,4 @@ update()
 ```
 
 ### UI
-Figma 작업 후 링크 첨부 예정
+- [Todo 예상 디자인](https://www.figma.com/design/WqAzHZ89oEReYfgQatwY1U/TODOTODO?node-id=30-302&t=FFOTjBqxK76MHKzh-4)
