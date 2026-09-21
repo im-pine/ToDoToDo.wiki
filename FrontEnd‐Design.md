@@ -9,7 +9,7 @@
 
 ### 디자인 이미지
 
-<img width="1385" height="952" alt="image" src="https://github.com/user-attachments/assets/22aa4060-be03-4a67-9345-7f4b388c752b" />
+<img width="1385" alt="image" src="https://github.com/user-attachments/assets/22aa4060-be03-4a67-9345-7f4b388c752b" />
 
 ***
 
