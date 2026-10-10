@@ -13,6 +13,8 @@
 - ✏️ [Design](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Design)
 - 🧩 [Components](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components)
   - [ToDo](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components#-todo)
+  - [TodoModal](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components#-todomodal)
+  - [TodoForm](https://github.com/im-pine/ToDoToDo/wiki/FrontEnd%E2%80%90Components#-todoform)
 
 # ⚙️ BackEnd
 
